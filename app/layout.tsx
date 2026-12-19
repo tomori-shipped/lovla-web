@@ -1,6 +1,7 @@
 import { SITE_URL, SITE_TITLE, SITE_DESCRIPTION, socialImage } from "@/lib/seo";
 import StructuredData from "@/components/seo/StructuredData";
 import type { Metadata } from "next";
+import Script from "next/script";
 import { hellixBold, inter, instrumentSerif } from "@/utils/fonts";
 import "./globals.css";
 
@@ -70,6 +71,7 @@ export default function RootLayout({
           }}
         />
         {children}
+        <Script src="/app-track.js" strategy="afterInteractive" />
       </body>
     </html>
   );
