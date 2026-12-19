@@ -15,7 +15,7 @@ const l = (...items: string[]): LegalContentBlock => ({
  */
 export const PRIVACY_POLICY_CONTENT: LegalPageContent = {
   title: "Privacy Policy",
-  lastUpdated: "November 7, 2026",
+  lastUpdated: "December 18, 2026",
   sections: [
     {
       number: 1,
@@ -102,7 +102,7 @@ export const PRIVACY_POLICY_CONTENT: LegalPageContent = {
           number: "2.7",
           title: "Our Website",
           content: [
-            p("When you visit lovla.app, our hosting provider processes standard technical data (such as your IP address, browser type, and pages requested) to deliver and secure the website. If you join our Android waitlist or use our contact form, we collect the email address and message you submit. Our website does not currently use advertising cookies or third-party analytics."),
+            p("When you visit lovla.app, our hosting provider processes standard technical data (such as your IP address, browser type, and pages requested) to deliver and secure the website. If you join our Android waitlist or use our contact form, we collect the email address and message you submit. Our website does not use advertising cookies. We use PostHog to count page visits and taps on our App Store buttons so we can see which pages are useful. This website analytics runs without cookies, does not record sessions, and is not linked to your name, email address, or Lovla account."),
           ],
         },
       ],
