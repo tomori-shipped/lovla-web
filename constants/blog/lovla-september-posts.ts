@@ -1,3 +1,4 @@
+import { decemberTwentyThirdPosts } from "./lovla-december-23-posts";
 import { decemberTwentySecondPosts } from "./lovla-december-22-posts";
 import { decemberTwentyFirstPosts } from "./lovla-december-21-posts";
 import { decemberTwentiethPosts } from "./lovla-december-20-posts";
@@ -107,6 +108,7 @@ export type LovlaStory = {
 };
 
 export const lovlaStories: LovlaStory[] = [
+  ...decemberTwentyThirdPosts,
   ...decemberTwentySecondPosts,
   ...decemberTwentyFirstPosts,
   ...decemberTwentiethPosts,
