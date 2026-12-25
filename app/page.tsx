@@ -2,6 +2,10 @@ import {
   SITE_URL,
   SITE_TITLE,
   SITE_DESCRIPTION,
+  SHARE_TITLE,
+  SHARE_DESCRIPTION,
+  socialImage,
+  socialVideo,
   pageMetadata,
 } from "@/lib/seo";
 import StructuredData from "@/components/seo/StructuredData";
@@ -27,6 +31,23 @@ export const metadata: Metadata = {
     "",
   ),
   title: { absolute: SITE_TITLE },
+  // What people see in a text message, instead of the search title.
+  openGraph: {
+    title: SHARE_TITLE,
+    description: SHARE_DESCRIPTION,
+    url: SITE_URL,
+    siteName: "Lovla",
+    locale: "en_US",
+    type: "website",
+    images: [socialImage],
+    videos: [socialVideo],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: SHARE_TITLE,
+    description: SHARE_DESCRIPTION,
+    images: [socialImage],
+  },
 };
 
 const faqs = [

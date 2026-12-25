@@ -1,4 +1,12 @@
-import { SITE_URL, SITE_TITLE, SITE_DESCRIPTION, socialImage } from "@/lib/seo";
+import {
+  SITE_URL,
+  SITE_TITLE,
+  SITE_DESCRIPTION,
+  SHARE_TITLE,
+  SHARE_DESCRIPTION,
+  socialImage,
+  socialVideo,
+} from "@/lib/seo";
 import StructuredData from "@/components/seo/StructuredData";
 import type { Metadata } from "next";
 import { hellixBold, inter, instrumentSerif } from "@/utils/fonts";
@@ -11,17 +19,18 @@ export const metadata: Metadata = {
   authors: [{ name: "The Lovla Team", url: SITE_URL }],
   creator: "Benekan Technologies LLC",
   openGraph: {
-    title: SITE_TITLE,
-    description: SITE_DESCRIPTION,
+    title: SHARE_TITLE,
+    description: SHARE_DESCRIPTION,
     type: "website",
     siteName: "Lovla",
     locale: "en_US",
     images: [socialImage],
+    videos: [socialVideo],
   },
   twitter: {
     card: "summary_large_image",
-    title: SITE_TITLE,
-    description: SITE_DESCRIPTION,
+    title: SHARE_TITLE,
+    description: SHARE_DESCRIPTION,
     images: [socialImage],
   },
   icons: { icon: "/lovla-favicon.ico" },
