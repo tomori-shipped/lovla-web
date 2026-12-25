@@ -38,7 +38,10 @@ const pages = new Map(
   walk(output)
     .filter(
       (file) =>
-        file.endsWith(".html") && !path.relative(output, file).startsWith("_"),
+        file.endsWith(".html") &&
+        !path.relative(output, file).startsWith("_") &&
+        // Private shop pages, kept out of search on purpose.
+        !/^shop\/(orders|unsubscribe)\.html$/.test(path.relative(output, file)),
     )
     .map((file) => {
       const pathname =

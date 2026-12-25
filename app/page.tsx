@@ -266,6 +266,35 @@ export default function Home() {
             </figcaption>
           </figure>
         </section>
+        <section className={styles.printed} aria-labelledby="printed-title">
+          <div>
+            <h2 id="printed-title">
+              Your story.
+              <br />
+              <em>Now on paper.</em>
+            </h2>
+            <p>
+              Send us your photos. We&apos;ll draw them, print them as a coloring
+              book for two, and mail it to your door.
+            </p>
+            <div className={styles.printedDo}>
+              <Link href="/shop" className={styles.primary}>
+                Make a coloring book{" "}
+                <ArrowRight size={18} aria-hidden="true" />
+              </Link>
+              <span>From $24.99. Order two and shipping is free.</span>
+            </div>
+          </div>
+          <Link href="/shop" tabIndex={-1} aria-hidden="true">
+            <Image
+              src="/shop/photos/open.webp"
+              width={2000}
+              height={1125}
+              alt=""
+              sizes="(max-width: 900px) 130vw, 980px"
+            />
+          </Link>
+        </section>
         <section
           id="how-it-works"
           className={`${styles.section} ${styles.howSection}`}

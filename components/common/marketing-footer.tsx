@@ -28,6 +28,7 @@ export default function MarketingFooter() {
             <span>Explore</span>
             <Link href="/#features">Features</Link>
             <Link href="/#how-it-works">How it works</Link>
+            <Link href="/shop">Coloring books</Link>
             <Link href="/press-kit">Press kit</Link>
             <Link href="/blog">Blog</Link>
           </nav>

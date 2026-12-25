@@ -1677,3 +1677,15 @@
 @media (prefers-reduced-motion: reduce) {
   .heroStage::before { animation: none; }
 }
+
+/* Printed coloring books */
+.printed { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; gap: 24px; max-width: 1180px; margin: 0 auto; padding: 120px 0 40px; }
+.printed h2 { margin: 0; font-family: var(--font-inter), sans-serif; font-weight: 500; font-size: clamp(38px, 4.4vw, 62px); letter-spacing: -0.045em; line-height: 1.1; color: #4b164c; }
+.printed h2 em { font-family: var(--font-instrument-serif), serif; font-weight: 400; font-size: 1.12em; }
+.printed p { margin: 22px 0 30px; max-width: 25em; font-size: 17px; line-height: 1.65; color: #75606f; }
+.printed > a { display: block; margin: 0 -90px 0 -30px; }
+.printed img { display: block; width: 100%; height: auto; }
+.printedDo { display: grid; justify-items: start; gap: 14px; }
+.printedDo span { font-size: 14px; color: #75606f; }
+@media (max-width: 1240px) { .printed { padding-left: 32px; padding-right: 32px; } }
+@media (max-width: 900px) { .printed { grid-template-columns: minmax(0, 1fr); padding: 88px 20px 10px; overflow: clip; } .printed > a { width: 160vw; margin: -10px 0 0 -11vw; } }

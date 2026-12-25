@@ -10,6 +10,12 @@ const baseUrl = SITE_URL;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = [
+    {
+      url: `${baseUrl}/shop`,
+      lastModified: new Date("2026-12-24"),
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
     ...lovlaStories.map((post) => ({
       url: `${baseUrl}/blog/${post.slug}`,
       lastModified: new Date(post.updatedDate ?? post.date),
