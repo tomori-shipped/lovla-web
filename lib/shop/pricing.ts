@@ -24,8 +24,11 @@ export function quote(book: Book, copies = 1, homes = 1): Quote {
   const pages = pageCount(book);
   const table = SIZES[book.product];
   const size = book.product === "magazine" ? pages : book.spreads.length;
-  const tier = table.find((t) => size <= t.upTo) ?? table[table.length - 1];
-  const n = Math.min(10, Math.max(1, Math.floor(copies))), h = Math.min(n, Math.max(1, homes));
+  const tier = table.find((t) => size <= t.upTo);
+  // A book longer than the largest size has no price. Refuse it rather than charge the largest size.
+  if (!tier) throw new Error(`This ${book.product === "magazine" ? "magazine" : "book"} is too long to print.`);
+  const whole = (v: number) => (Number.isFinite(v) ? Math.floor(v) : 1);
+  const n = Math.min(10, Math.max(1, whole(copies))), h = Math.min(n, Math.max(1, whole(homes)));
   const extra = tier.extra * (n - 1), shipping = n >= FREE_FROM ? 0 : SHIPPING;
   return { book: tier.price, extra, copies: n, shipping, homes: h, pages, total: tier.price + extra + shipping };
 }
