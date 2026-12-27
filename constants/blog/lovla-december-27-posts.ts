@@ -235,117 +235,119 @@ export const decemberTwentySeventhPosts: LovlaStory[] = [
     ],
   },
   {
-    slug: "long-distance-anniversary-ideas",
-    title: "15 Long Distance Anniversary Ideas That Feel Like You Are Together",
-    seoTitle: "15 Long Distance Anniversary Ideas for Couples",
+    slug: "six-month-anniversary-ideas-long-distance",
+    title: "12 Six Month Anniversary Ideas for Long Distance Couples",
+    seoTitle: "12 Six Month Anniversary Ideas for Long Distance",
     description:
-      "Fifteen long distance anniversary ideas for couples apart: video call dates, gifts to send, memory projects and ways to make the day feel shared.",
+      "Twelve six month anniversary ideas for long distance couples: easy video call dates, small gifts to mail and simple ways to mark half a year together apart.",
     date: "2026-12-27",
-    image: "/blog/long-distance-anniversary-ideas.webp",
+    image: "/blog/six-month-anniversary-ideas-long-distance.webp",
     category: "Long distance",
     coverText: "Happy anniversary, from afar.",
     imageAlt:
-      "Colored pencil illustration split into two cozy rooms, a woman with short dark hair in one and a man with a beard in the other, each holding a small cake with a lit candle up to a laptop on a video call, connected by a ribbon of hand drawn hearts and photos floating between the rooms, with the handwritten headline Happy anniversary, from afar.",
+      "Colored pencil illustration split into two cozy rooms, a woman with short dark hair in one and a man with a beard in the other, each holding a small cake with a lit candle beside a laptop on a video call, connected by a ribbon of hand drawn hearts and photos floating between the rooms, with the handwritten headline Happy anniversary, from afar.",
     answer:
-      "The best long distance anniversary ideas mix three things: something you do together live, something your partner can hold, and something that celebrates your history. Plan a video call dinner where you cook the same meal, send a small package timed to arrive that morning, and make a memory project like a timeline of your favorite moments or a letter for every year. Below are fifteen ideas, from low budget to special, that come up again and again when long distance couples on Reddit ask how to make the day count.",
+      "For a six month anniversary in a long distance relationship, keep it simple, personal and shared: plan one video call date with a small ritual like matching desserts, send a short letter or a little package that arrives on the day, and look back on your first six months with a list of favorite moments. Six months is a milestone, not a wedding, so effort and memory matter more than money. Below are twelve ideas long distance couples on Reddit keep asking about, with what to say and how much to spend.",
     featureLine:
-      "Pick a favorite photo of the two of you, and Lovla can turn it into a coloring page you color together on your anniversary, even while you are apart, then keep it in your shared journal.",
+      "Pick your favorite photo from your first six months, and Lovla can turn it into a coloring page you color together on the day, even while you are apart, then keep it in your shared journal.",
     sections: [
       {
-        title: "How do you celebrate an anniversary long distance?",
+        title: "Should you celebrate six months in a long distance relationship?",
         paragraphs: [
-          "Long distance couples asking for anniversary help usually want the same thing: a day that feels shared, not just a text and a video call that ends like any other. The trick is to plan the day with a beginning, a middle and an end, just like an in person date.",
-          "Start the day with something waiting for them, share a live activity in the evening, and close with a moment you will both remember. Even a small budget can do all three.",
+          "Yes, if it matters to either of you. Half a year apart is real effort, and marking it is a simple way to say you noticed. Long distance couples asking about six month anniversaries usually worry about doing too much or too little. The safe answer is something small and thoughtful that you do together.",
+          "If you are not sure whether your partner cares about monthly milestones, just ask. A quick message like should we do something for six months is better than guessing.",
         ],
       },
       {
-        title: "What are 15 long distance anniversary ideas?",
-        paragraphs: ["Mix and match these depending on your budget, time zones and which anniversary it is."],
+        title: "What are 12 six month anniversary ideas for long distance couples?",
+        paragraphs: ["Choose one or two. You do not need to do all of them."],
         items: [
-          "Cook the same dinner on a video call, with the recipe and a shopping list sent a week ahead.",
-          "Order a surprise delivery of their favorite food from a restaurant near them.",
-          "Send a care package timed to arrive on the day, with a note marked open first.",
-          "Write a letter for every month or year you have been together and read them aloud on a call.",
-          "Make a timeline of your relationship with a photo and caption for each big moment.",
-          "Recreate your first date or first call, same snack, same song, same questions.",
-          "Watch the movie you saw on your first date, or a movie that started an inside joke, at the same time.",
-          "Play an online game together, then give the winner a prize they can redeem on your next visit.",
-          "Make a playlist with one song for every milestone and listen to it together.",
-          "Do a question jar call: each of you writes ten questions about your history and takes turns answering.",
-          "Color or draw something together from one of your favorite photos.",
-          "Plan your next visit in detail, booking something you will do together when you meet.",
-          "Write open when letters for the hard days ahead and mail them as a set.",
-          "Take a virtual tour of a city you want to visit together and plan a dream itinerary.",
-          "Record a short video message from the places that matter to your story, like your favorite cafe or the airport.",
+          "Make a six month highlight list: one favorite moment from each month, read aloud on a call.",
+          "Eat the same dessert on a video call, like a cupcake with one candle each.",
+          "Write a short letter about the moment you knew you liked them and mail it a week early.",
+          "Send a small package with their favorite snack and a handwritten card marked open on the call.",
+          "Rewatch the first movie or show you ever watched together, pressing play at the same time.",
+          "Play a game you both love, with a silly prize the winner claims at your next visit.",
+          "Make a six song playlist, one song for each month together.",
+          "Swap ten questions about your first six months and see who remembers more.",
+          "Color or draw a picture together from one of your favorite photos.",
+          "Plan one specific thing you will do on your next visit and put it on a shared calendar.",
+          "Record a short voice note about what you have learned about each other so far.",
+          "Order a surprise meal delivery from a restaurant near them for your call.",
         ],
+        links: [{ title: "35 long distance anniversary ideas", href: "/blog/long-distance-anniversary-ideas" }],
       },
       {
-        title: "Which ideas fit your budget?",
-        paragraphs: ["You do not need to spend much to make the day special."],
+        title: "How much should you spend on a six month anniversary?",
+        paragraphs: ["Very little. Six months is about showing you care, not about the price tag."],
         table: {
           headers: ["Budget", "Ideas", "Why it works"],
           rows: [
-            ["Free", "Letters read aloud, question jar call, timeline, playlist", "All about effort and memory"],
-            ["Under 30 dollars", "Same dinner on video call, small care package, coloring together", "Shared experience plus something to hold"],
-            ["Under 80 dollars", "Food delivery surprise, framed photo, open when letters set", "Feels like a real celebration"],
-            ["Splurge", "Book something for your next visit", "Turns the anniversary into a countdown"],
+            ["Free", "Highlight list, letter by voice note, playlist, question swap", "Personal and easy to do on a call"],
+            ["Under 25 dollars", "Matching desserts, small snack package, mailed letter", "Something to hold plus a shared moment"],
+            ["Under 50 dollars", "Meal delivery for your call, a printed photo", "Feels special without being too much"],
           ],
         },
       },
       {
-        title: "What should you send for a long distance anniversary?",
+        title: "What should you write in a six month anniversary message?",
         paragraphs: [
-          "Long distance couples often say the gifts that mean the most are personal, not expensive: a handwritten letter with specific memories, a shirt that smells like you, printed photos, a book with notes in the margins or a small item tied to an inside joke. Order early, since shipping can be slow, and add tracking so you are not worrying on the day.",
+          "Be specific. Mention one moment from the last six months, one thing you admire about how they handle the distance, and one thing you are looking forward to. Three or four honest sentences beat a long poem.",
+        ],
+        items: [
+          "Six months ago I had no idea how much I would look forward to your good morning texts.",
+          "I love how you make the distance feel smaller, especially when you call just to say hi.",
+          "Here is to the next six months and to finally doing our first trip together.",
         ],
         links: [
-          { title: "Ways to send a gift to a long distance partner", href: "/blog/ways-to-send-a-gift-to-long-distance-partner" },
           { title: "What to write in a letter to a long distance partner", href: "/blog/what-to-write-in-letter-to-long-distance-partner" },
+          { title: "Paragraphs for a long distance boyfriend", href: "/blog/paragraphs-for-long-distance-boyfriend" },
         ],
       },
       {
-        title: "How do you handle time zones on your anniversary?",
+        title: "What if you are in different time zones on the day?",
         paragraphs: [
-          "Decide whose date counts, or celebrate twice. Some couples pick a two day window so each partner gets a morning surprise in their own time zone. Schedule the main call for a time when neither of you is rushing to work or falling asleep, even if that means celebrating on the weekend closest to the date.",
+          "Pick the day that works for both schedules, even if it is the weekend after. Some couples send a message at midnight in each time zone so both people wake up to something sweet. The main call matters more than the exact date.",
         ],
         links: [{ title: "Long distance with different time zones", href: "/blog/long-distance-different-time-zones" }],
       },
       {
-        title: "How do you make the anniversary feel less lonely?",
+        title: "How do you make the next six months easier?",
         paragraphs: [
-          "It is normal for the day to feel bittersweet. Name it out loud: it is okay to say you wish you were together. Then focus on what you are building. Ending the call by planning your next visit, or adding one new memory to a shared journal, turns the distance into a chapter instead of the whole story.",
+          "Use the anniversary to look ahead. Talk about when you will see each other next, what is working in your routine and one thing you would like to change. Ending the call with a plan gives the distance a shape, and a shared journal of small moments makes the next milestone even easier to celebrate.",
         ],
         links: [
-          { title: "Long distance relationship activities", href: "/blog/long-distance-relationship-activities" },
           { title: "Keep a long distance relationship alive", href: "/blog/keep-long-distance-relationship-alive" },
+          { title: "Long distance relationship activities", href: "/blog/long-distance-relationship-activities" },
         ],
       },
     ],
     keywords: {
-      primary: "long distance anniversary ideas",
-      secondary: ["long distance anniversary ideas for him", "long distance anniversary ideas for her", "ldr anniversary"],
+      primary: "six month anniversary ideas long distance",
+      secondary: ["6 month anniversary ideas long distance", "long distance six month anniversary gift", "ldr 6 month anniversary"],
       source:
-        "Reddit via Google site search (checked 2026-12-27): recurring r/LongDistance and r/LDR threads asking for six month, three year and four year anniversary ideas, how couples in LDRs make anniversaries special, and meaningful budget gifts; Google related searches include long distance anniversary ideas for him and for her.",
+        "Reddit via Google site search (checked 2026-12-27): recurring r/LongDistance and r/LDR threads asking for six month and other anniversary ideas, how couples in LDRs mark milestones, and meaningful budget gifts.",
     },
     faqs: [
       {
-        question: "How do you celebrate an anniversary when you are long distance?",
+        question: "Is a six month anniversary a big deal in a long distance relationship?",
         answer:
-          "Combine a live activity like a video call dinner, a gift that arrives on the day, and a memory project such as letters or a relationship timeline.",
+          "It is a milestone worth a small celebration. Half a year of effort across the distance deserves a thoughtful call, a note or a small gift.",
       },
       {
-        question: "What is a cheap long distance anniversary idea?",
+        question: "What is a cheap six month anniversary idea for long distance?",
         answer:
-          "Write a letter for every month or year together and read them aloud on a call, or make a playlist with one song for each milestone.",
+          "Make a list of one favorite moment from each month and read it aloud on a call, or make a six song playlist together.",
       },
       {
-        question: "What should I send my long distance partner for our anniversary?",
+        question: "Should you buy a gift for a six month anniversary?",
         answer:
-          "Personal gifts mean the most: a handwritten letter, printed photos, a worn shirt or something tied to an inside joke. Ship early with tracking.",
+          "Not necessarily. A letter or a small snack package is plenty. Talk first so you both have the same expectations.",
       },
     ],
     related: [
+      { href: "/blog/long-distance-anniversary-ideas", title: "Long distance anniversary ideas" },
       { href: "/blog/virtual-date-ideas", title: "Virtual date ideas" },
-      { href: "/blog/digital-care-package-long-distance", title: "Digital care package for long distance" },
     ],
   },
   {
